@@ -1,0 +1,38 @@
+
+FairFace Training Report - Config 1.25
+============================================================
+
+Configuration:
+  • Dataset Config: 1.25 (Wider face crops)
+  • Dataset Source: HuggingFace FairFace
+  • Training Samples: 86744
+  • Validation Samples: 10954
+
+Model Architecture:
+  • Type: Custom CNN Multi-Task Learning
+  • Input Size: 224x224x3
+  • Output Tasks: Age (9 classes), Gender (2 classes), Race (7 classes)
+  • Total Parameters: 2,169,938
+
+Training Configuration:
+  • Batch Size: 32
+  • Epochs: 30
+  • Optimizer: Adam (lr=0.001)
+  • Loss: Sparse Categorical Crossentropy
+  • Data Augmentation: Yes (flip, brightness, contrast)
+
+Final Results:
+  • Age Accuracy: 0.5582 (55.82%)
+  • Gender Accuracy: 0.9328 (93.28%)
+  • Race Accuracy: 0.6485 (64.85%)
+  • Total Loss: 2.1176
+
+Training Time: ~1355 minutes (approx)
+
+Model Files:
+  • fairface_final_model_newconfig125.keras (Full model)
+  • fairface_model_newconfig125.weights.h5 (Weights only)
+  • fairface_best_model_newconfig125.h5 (Best checkpoint)
+
+============================================================
+Generated: 2025-11-18 15:22:48.170825

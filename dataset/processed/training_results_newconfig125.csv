@@ -1,0 +1,2 @@
+Configuration,Dataset,Training_Samples,Validation_Samples,Image_Size,Batch_Size,Epochs,Age_Accuracy,Gender_Accuracy,Race_Accuracy,Total_Loss,Model_File
+Config 1.25,FairFace HuggingFace,86744,10954,224x224,32,30,0.5582,0.9328,0.6485,2.1176,fairface_final_model_newconfig125.keras
